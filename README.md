@@ -4,8 +4,8 @@ Projeto final de tecnologias de scripting e automação
 
 ## Descrição do Projeto
 
-**CriptoMenu** é um script em **Bash** que permite consultar o preço de **30 criptomoedas populares** de forma **interativa e em tempo real**, utilizando a **API pública da CoinGecko**.  
-O projeto foi desenvolvido como exercício educativo para demonstrar **automação, chamadas de API e menus interativos em Bash**.
+**CriptoMenu** é um script em **Bash** que permite consultar o preço de **30 criptomoedas populares** de forma **interativa e em tempo real**, utilizando a **CoinGecko**.  
+
 
 O script abre um **menu no terminal**, onde o utilizador pode selecionar a criptomoeda desejada. Ao escolher, o script:
 
@@ -21,6 +21,6 @@ O script abre um **menu no terminal**, onde o utilizador pode selecionar a cript
 - Consulta de preços **em tempo real** via API CoinGecko.  
 - Exibição do **link oficial da moeda**.  
 - Abertura automática do link no navegador.  
-- Projeto educativo, seguro e fácil de usar em **Linux/macOS**.
+
 
 
